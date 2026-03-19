@@ -19,7 +19,7 @@ Teste
 
 <<  COLOQUE A IMAGEM AQUI >>
 
-
+git config --global user.name
 
 ## Print da home-page criada
 
