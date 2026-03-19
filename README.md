@@ -11,7 +11,7 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 - Nome:
 - Matricula:
 - Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Breve descrição sobre seu projeto: TESTE TESTE
 
 Teste
 ## Print do(s) wireframe(s) criado
